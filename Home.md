@@ -1,4 +1,4 @@
-# Welcome to the QGIS User Conference Website Wiki
+# QGIS User Conference Website Organiser Wiki
 
 Welcome to the **QGIS User Conference (QGIS-UC) Website Wiki**.
 
