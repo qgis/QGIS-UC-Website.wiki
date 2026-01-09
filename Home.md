@@ -1,6 +1,6 @@
 # QGIS User Conference Website Organiser Wiki
 
-Welcome to the **QGIS User Conference (QGIS-UC) Website Wiki**.
+Welcome to the **QGIS User Conference (QGIS-UC) organiser Wiki**.
 
 This wiki is the **single source of truth** for organising, running, and maintaining a QGIS User Conference and its website.  
 It documents **how a QGIS User Conference is organised**, not just how the website works.
