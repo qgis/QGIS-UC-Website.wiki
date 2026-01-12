@@ -196,19 +196,6 @@ Tools are intentionally decoupled to allow:
 
 ---
 
-## Design principles
-
-Everything documented here follows these principles:
-
-* **Clarity over cleverness**
-* **Separation over shortcuts**
-* **Reproducibility over convenience**
-* **Documentation over oral tradition**
-
-If a process is not documented, it is considered incomplete.
-
----
-
 ## For future organisers
 
 If you are organising a future QGIS User Conference:
@@ -225,16 +212,7 @@ This wiki exists so that **every new organising team starts one step ahead**, no
 
 ## Contributing to this wiki
 
-This wiki is a living document.
-
-If you:
-
-* improve a workflow
-* simplify a setup
-* discover a pitfall
-* change a tool or process
-
-please update the documentation so the next organisers benefit.
+If you improve a workflow, simplify a setup, discover a pitfall, change a tool or process please update the documentation so the next organisers benefit.
 
 ---
 
